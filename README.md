@@ -1,7 +1,7 @@
 # <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> Hi, I'm Kodi Prakash Senapati
 
 <h3 align="center">
-🚀 Lead Data Scientist | Generative AI & Agentic AI Expert | AI Trainer | AI Consultant
+🚀 Founder | Lead Data Scientist | Generative AI & Agentic AI Architec | Trainer | 1-on-1 Mentor | Small Group Mentor
 </h3>
 
 <p align="center">
@@ -282,3 +282,20 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+## 🤝 Let's Connect
+
+<p align="center">
+
+<a href="https://github.com/kodigitaccount">
+<img src="https://img.shields.io/badge/GitHub-kodigitaccount-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/your-linkedin-profile/">
+<img src="https://img.shields.io/badge/LinkedIn-Kodi%20Prakash%20Senapati-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:your-email@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail"/>
+</a>
+
+</p>
