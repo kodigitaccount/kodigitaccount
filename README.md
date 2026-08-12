@@ -12,7 +12,7 @@ Helping developers and enterprises build Production-Ready AI Applications
 
 ## 👨‍💻 About Me
 
-🎯 Lead Data Scientist with **18+ Years of Industry Experience**
+🎯 Lead Data Architecture with **20+ Years of Industry Experience**
 
 🤖 Specialized in **Generative AI, Agentic AI, LLM Engineering & AI Automation**
 
