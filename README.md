@@ -1,7 +1,7 @@
 # <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> Hi, I'm Kodi Prakash Senapati
 
 <h3 align="center">
-🚀 Founder | Lead Data Scientist | Generative AI & Agentic AI Architecture | Trainer | 1-on-1 Mentor | Small Group Mentor
+🚀 Founder | Chief AI Architecture | Forward Deployed AI Engineer | Lead Data Scientist | Generative AI & Agentic AI Architecture | Trainer | 1-on-1 Mentor | Small Group Mentor
 </h3>
 
 <p align="center">
